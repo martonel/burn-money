@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: StringTableCollection1 Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: StringTableCollection1
+  m_TableCollectionNameGuidString: 0d4a9f61382bb594c8781925aabf8c45
+  m_Entries:
+  - m_Id: 12135727104
+    m_Key: Main Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 168419688448
+    m_Key: Main Start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 234266066944
+    m_Key: Main description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 555604279296
+    m_Key: Desc Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 670297522176
+    m_Key: Desc desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1095495090176
+    m_Key: Desc money
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1299355041792
+    m_Key: Desc gold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1394632851456
+    m_Key: Desc energy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1501981868032
+    m_Key: Desc shoe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1729141178368
+    m_Key: Desc back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2243341877248
+    m_Key: Level end title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2402071117824
+    m_Key: Level end point
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2492055715840
+    m_Key: Level end maxPoint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2572284362752
+    m_Key: Level end reset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2628135714816
+    m_Key: Level end back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12007736115200
+    m_Key: First Next Btn
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1472699576582144024
+  references:
+    version: 2
+    RefIds:
+    - rid: 1472699576582144024
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1740220391575

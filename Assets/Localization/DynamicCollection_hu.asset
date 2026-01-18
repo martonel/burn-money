@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: DynamicCollection_hu
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: hu
+  m_SharedData: {fileID: 11400000, guid: a51128d9fa68be64f81462b0b61e614b, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1472699576582144030
+  m_TableData:
+  - m_Id: 5672304640
+    m_Localized: "Sebess\xE9g: {0}"
+    m_Metadata:
+      m_Items:
+      - rid: 1472699576582144030
+  - m_Id: 362011983872
+    m_Localized: "P\xE9nz: {0}"
+    m_Metadata:
+      m_Items:
+      - rid: 1472699576582144030
+  - m_Id: 433264820224
+    m_Localized: "\xC9gett: {0}"
+    m_Metadata:
+      m_Items:
+      - rid: 1472699576582144030
+  - m_Id: 513770291200
+    m_Localized: "Id\u0151: {0}"
+    m_Metadata:
+      m_Items:
+      - rid: 1472699576582144030
+  - m_Id: 15873672249344
+    m_Localized: "Eredm\xE9ny: {0}"
+    m_Metadata:
+      m_Items:
+      - rid: 1472699576582144030
+  - m_Id: 16162798206976
+    m_Localized: "Max eredm\xE9ny: {0}"
+    m_Metadata:
+      m_Items:
+      - rid: 1472699576582144030
+  references:
+    version: 2
+    RefIds:
+    - rid: 1472699576582144030
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 362011983872
+        - id: 5672304640
+        - id: 433264820224
+        - id: 513770291200
+        - id: 16162798206976
+        - id: 15873672249344
